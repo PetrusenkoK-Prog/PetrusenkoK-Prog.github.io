@@ -73,8 +73,9 @@ body {
   border-color: var(--green-dark);
 }
 
-.site-footer p {
-      text-align:left;
+footer .site-footer p,
+footer p {
+   text-align: left !important;
 }
 
 /* ===== Планшеты и десктопы (от 768px) ===== */
