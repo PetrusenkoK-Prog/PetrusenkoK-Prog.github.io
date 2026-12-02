@@ -31,12 +31,12 @@ body {
 
 /* ---------- Меню: на смартфоне столбец, от 768px строка ---------- */
 .site-nav {
-  background-color: var(--green-light);
-  border-bottom: 1px solid var(--green-border);
+  background-color: transparent;
+  border-bottom: none;
 }
 
 .site-nav .nav-link {
-  color: var(--green-dark);
+  color: #fff;
 }
 
 .site-nav .nav-link:hover,
