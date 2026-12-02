@@ -23,6 +23,7 @@ body {
 .site-header,
 .site-footer {
   background-color: var(--green-dark);
+  text-align: left;
 }
 
 .site-title {
@@ -73,10 +74,6 @@ body {
   border-color: var(--green-dark);
 }
 
-footer .site-footer p,
-footer p {
-   text-align: left !important;
-}
 
 /* ===== Планшеты и десктопы (от 768px) ===== */
 @media screen and (min-width: 768px) {
