@@ -23,7 +23,7 @@ body {
 .site-header,
 .site-footer {
   background-color: var(--green-dark);
-  text-align: left;
+  text-align: left !important;
 }
 
 .site-title {
