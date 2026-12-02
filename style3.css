@@ -73,6 +73,10 @@ body {
   border-color: var(--green-dark);
 }
 
+.site-footer p {
+      text-align:left;
+}
+
 /* ===== Планшеты и десктопы (от 768px) ===== */
 @media screen and (min-width: 768px) {
 
@@ -83,7 +87,7 @@ body {
   .site-nav .nav-item + .nav-item {
     border-top: none;
   }
-
+   
   .table {
     font-size: 1rem;
   }
