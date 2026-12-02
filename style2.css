@@ -25,7 +25,7 @@ img {
   width: 100%;
   display: flex;
   align-items: center;
-  justify-content:space-between
+  justify-content:space-between;
   gap: 12px;
   background-color: #2f4f2f;
   color: #fff;
